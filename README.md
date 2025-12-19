@@ -1,43 +1,75 @@
-<h1 align="center">Hello Everyone 👋, I'm ShyoCode✨</h1>
-<h3 align="center">I'm a beginner from Indonesia who likes coding while listening to music on Spotify.</h3>
+## Hi there 👋 I'm ShyoCode
 
 <p align="center">
-  <img src="https://files.catbox.moe/38z3bm.jpg" alt="profile" width="686" height="412" style="border-radius:20px;"/>
+  <img src="https://files.catbox.moe/n21sl6.jpg" width="140" alt="ShyoCode Avatar">
+</p>
+
+💻 Web Developer | 🎨 UI/UX Enthusiast | ⚡ Frontend Learner  
+
+Saya suka membangun website yang **modern, responsive, dan aesthetic**.  
+Fokus pada frontend, JavaScript interaksi, UI/UX, dan eksplorasi Canvas.
+
+---
+
+### 🚀 Tech Stack
+**Frontend**
+- HTML5, CSS3
+- JavaScript, TypeScript
+
+**Backend (Basic)**
+- Python
+- Laravel
+- REST API
+
+**Design & Tools**
+- UI / UX Design
+- Figma
+- Git & GitHub
+- VS Code
+- Prompt Engineering
+
+**Deployment**
+- Vercel
+
+---
+
+### 🧠 Skills
+- Responsive Web Design  
+- UI / UX Design  
+- Canvas API  
+- Debugging  
+- Basic SEO  
+
+---
+
+### 📌 Featured Projects
+🛒 **Web Shop**  
+🔗 https://neko.hime.my.id  
+
+🎮 **Mini Game / Playground**  
+🔗 https://shyogame.vercel.app/
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shyoaja&show_icons=true&theme=tokyonight" height="160">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shyoaja&layout=compact&theme=tokyonight" height="160">
 </p>
 
 ---
-# 💻 Website Me For Tup Ap Games 
 
-- **Link:** [Nekohime Chan](https://neko.hime.my.id)
-
----
-
-## ⚡ Recent highlights  
-
-- Built ProjectA — a realtime chat app with WebSocket & Node.  
-- Created ProjectB — a static site generator for docs.  
-- Maintainer of npm-package-x.  
-
-[See my projects](#-projects) · [Contact me](#-reach-me)  
+### 🔥 GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shyoaja&theme=tokyonight">
+</p>
 
 ---
 
-## 🚀 Projects  
-
-- [ProjectA](#) — Realtime chat app with Node & WebSocket.  
-  *Highlights:* Authentication, rooms, file uploads.  
-
-- [ProjectB](#) — Minimal docs static site generator.  
-  *Highlights:* Markdown to HTML, plugin system.  
+### 📫 Reach Me
+- GitHub: https://github.com/Shyoaja  
+- Email: shyoaja@gmail.com  
 
 ---
 
-## 📮 Follow My Social Media 
-
-- **Email:** [shyoaja@gmail.com](mailto:shyoaja@gmail.com)  
-- **YouTube:** [ShyoOFFC](https://www.youtube.com/@ShyoOFFC)
-- **Instagram:** [Nekohime](https://Instagram.com//nekohime_nc)
-- **Tiktok:** [Shyo](https://tiktok.com//@shyonotsepuh) 
-- **Portfolio:** [shyoproto.vercel.app](https://shyoproto.vercel.app)  
-
----
+⭐ _Always learning, always improving._
